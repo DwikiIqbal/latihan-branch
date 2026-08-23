@@ -1,4 +1,2 @@
 # Ini adalah repository untuk latihan membuat branch baru di Github
-Belajar Github di DIcoding itu seru lohh
-
-
+Github itu asyikkk loh rek
